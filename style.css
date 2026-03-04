@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    background-color: black;
+    padding-left: 100px;
+    display: flex ;
+    justify-content: space-between;
+}
+button{
+    border: none;
+    color: black;
+    background-color: orange;
+}
+select{
+    background-color: rgb(255, 166, 0);
+    color: rgb(15, 14, 14);
+    border-radius: 10px;
+}
+body{
+    background-image: url(https://gaming-cdn.com/images/products/9459/orig/counter-strike-2-pc-mac-game-steam-cover.jpg?v=1742208833);
+    background-size: 100%;
+    background-position: center;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+b{
+    color: rgb(240, 244, 4);
+}
+.rang{
+    background-color: rgb(35, 35, 35);
+}
+footer{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: end;
+    border-radius: 10px;
+}
